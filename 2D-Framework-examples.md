@@ -10,8 +10,12 @@
 
 import StructuralEngineering.FEM.system as se
 
-# create a new system object
+# Create a new system object.
 system = se.SystemElements()
+
+# Add beams to the system. Positive z-axis is down, positive x-axis is the right.
+system.add_element(location_list=[[0, 0], [3, -4]], EA=5e9, EI=8000)
+system.add_element(location_list=[[3, -4], [8, -4]], EA=5e9, EI=4000)
 
 # get a visual of the element ID's and the node ID's
 system.show_structure()
