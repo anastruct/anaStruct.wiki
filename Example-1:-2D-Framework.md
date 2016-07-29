@@ -1,6 +1,4 @@
-# 2D Framework examples
-
-## Example 1
+## Example 1: 2D Framework
 
 ![](https://github.com/ritchie46/structural_engineering/blob/791d739ad86a4a4470764588fca6561deec13cac/wiki/example_1.PNG?raw=true)
 
