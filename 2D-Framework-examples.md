@@ -12,4 +12,13 @@ import StructuralEngineering.FEM.system as se
 
 # create a new system object
 system = se.SystemElements()
+
+# get a visual of the element ID's and the node ID's
+system.show_structure()
+```
+
+image
+
+```python
+
 ```
