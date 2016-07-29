@@ -21,32 +21,37 @@ system.add_element(location_list=[[3, -4], [8, -4]], EA=5e9, EI=4000)
 system.show_structure()
 ```
 
-image
+![](https://github.com/ritchie46/structural_engineering/blob/wiki/wiki/wosupports_1.png?raw=true)
 
 ```python
 # add loads to the element ID 2
 system.q_load(elementID=2, q=10, direction=1)
 
+# add hinged support to node ID 1
+system.add_support_hinged(1)
+
+# add fixed support to node ID 2
+system.add_support_fixed(3)
+
 # solve
 system.solve()
 
+# show the structure
+system.show_structure()
+```
+![](https://github.com/ritchie46/structural_engineering/blob/wiki/wiki/supports_1.png?raw=true)
+```python
 # show the bending moment
 #system.show_bending_moment()
 ```
-
-image
-
+![](https://github.com/ritchie46/structural_engineering/blob/wiki/wiki/moment_1.png?raw=true)
 ```python
 # show the shear force
 system.show_shear_force()
 ```
-
-```python
-# show the shear force
-system.show_shear_force()
-```
-
+![](https://github.com/ritchie46/structural_engineering/blob/wiki/wiki/shear_1.png?raw=true)
 ```python
 # show the normal force
 system.show_normal_force()
 ```
+![](https://github.com/ritchie46/structural_engineering/blob/wiki/wiki/normal_1.png?raw=true)
