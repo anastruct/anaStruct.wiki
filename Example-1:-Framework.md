@@ -40,7 +40,7 @@ system.show_structure()
 ![](https://github.com/ritchie46/structural_engineering/blob/wiki/wiki/supports_1.png?raw=true)
 ```python
 # show the bending moment
-#system.show_bending_moment()
+system.show_bending_moment()
 ```
 ![](https://github.com/ritchie46/structural_engineering/blob/wiki/wiki/moment_1.png?raw=true)
 ```python
