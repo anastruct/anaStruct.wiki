@@ -1,6 +1,6 @@
 ## Example 2: Truss framework
 
-![](https://github.com/ritchie46/structural_engineering/blob/791d739ad86a4a4470764588fca6561deec13cac/wiki/example_1.PNG?raw=true)
+![](https://github.com/ritchie46/structural_engineering/blob/wiki/wiki/example_2.PNG?raw=true)
 
 ```python
 # if using ipython notebook
@@ -20,8 +20,7 @@ system.add_truss_element(location_list=[[0, 0], [5, -5]], EA=5000 * math.sqrt(2)
 # get a visual of the element ID's and the node ID's
 system.show_structure()
 ```
-
-![](https://github.com/ritchie46/structural_engineering/blob/wiki/wiki/wosupports_1.png?raw=true)
+![](https://github.com/ritchie46/structural_engineering/blob/wiki/wiki/structure_2.png?raw=true)
 
 ```python
 # get a visual of the element ID's and the node ID's
@@ -37,7 +36,7 @@ system.point_load(Fx=10, nodeID=2)
 # show the structure
 system.show_structure()
 ```
-![](https://github.com/ritchie46/structural_engineering/blob/wiki/wiki/supports_1.png?raw=true)
+
 ```python
 # solve
 system.solve()
