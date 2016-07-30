@@ -37,7 +37,7 @@ system.solve()
 # show the structure
 system.show_structure()
 ```
-![](https://github.com/ritchie46/structural_engineering/blob/wiki/wiki/supports_1.png?raw=true)
+![](https://github.com/ritchie46/structural_engineering/blob/wiki/wiki/supports_1_.png?raw=true)
 ```python
 # show the bending moment
 system.show_bending_moment()
