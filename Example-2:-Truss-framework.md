@@ -36,7 +36,7 @@ system.point_load(Fx=10, nodeID=2)
 # show the structure
 system.show_structure()
 ```
-![](https://github.com/ritchie46/structural_engineering/blob/wiki/wiki/structure_w_supp_2.png?raw=true)
+![](https://github.com/ritchie46/structural_engineering/blob/wiki/wiki/structure_wi_supp_2.png?raw=true)
 ```python
 # solve
 system.solve()
