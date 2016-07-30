@@ -6,3 +6,7 @@ For the latest version download this repository and unzip the file. Open the com
 ```
 $ python setup.py install
 ```
+
+## 2D FEM Frames and Trusses
+There are a few examples explaining how the 2D FEM package can be used.
+* [Example 1](https://github.com/ritchie46/structural_engineering/wiki/Example-1:-Framework)
