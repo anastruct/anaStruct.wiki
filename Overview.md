@@ -32,8 +32,8 @@ system.add_truss_element(location_list=[[0, 0], [0, -5]], EA=5000)
 ```
 
 ### Parameters
-* location_list: A list containing tuples with the coordinates of node 1 and node 2 of the element.
-* EA: Integer or float value of the Young's modulus * Area
+* __location_list:__ A list containing tuples with the coordinates of node 1 and node 2 of the element.
+* __EA:__ Integer or float value of the Young's modulus * Area
 
 ## Node and Element ID's
 The ID's of the elements and the nodes are automatically generated. The first ID starts at 1. After adding all the elements to system, a visual result can be displayed.
@@ -61,8 +61,8 @@ system.add_support_spring(nodeID=4, translation=3, K=4000)
 ```
 
 ### Parameters
-* nodeID: Integer value representing the ID of the node
-* translation: Integer value representing the axis of the spring:
+* __nodeID:__ Integer value representing the ID of the node
+* __translation:__ Integer value representing the axis of the spring:
     * 1: x-axis
     * 2: z-axis
     * 3: y-axis
