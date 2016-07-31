@@ -10,7 +10,7 @@ $ python setup.py install
 ## 2D FEM Frames and Trusses
 ![](https://github.com/ritchie46/structural_engineering/blob/wiki/wiki/example_3/structure_3.png?raw=true =125x)
 Overview on how to use the package:  
-*[Overview](https://github.com/ritchie46/structural_engineering/wiki/Overview)  
+* [Overview](https://github.com/ritchie46/structural_engineering/wiki/Overview)  
 
 There are a few examples explaining how the 2D FEM package can be used.
 * [Example 1](https://github.com/ritchie46/structural_engineering/wiki/Example_1)
