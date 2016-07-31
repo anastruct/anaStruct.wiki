@@ -65,3 +65,34 @@ system.add_support_spring(nodeID=4, translation=3, K=4000)
     * 1: x-axis
     * 2: z-axis
     * 3: y-axis
+
+## Loads
+There can be added two types of loads. A point load at the nodes and a q-load at the elements. A point load can't be added in the middle of an element, just add another node!
+
+```python
+system.point_load(Fx=10, nodeID=2)
+system.q_load(elementID=2, q=10, direction=1)
+```
+
+### Parameters
+* Fx: Numerical value representing the force in the direction of the x-axis. For the opposite direction, use the minus sign.
+* Fz: Numerical value representing the force in the direction of the z-axis. 
+* nodeID: Integer value representing the ID of the node.
+* elementID: Integer value representing the ID of the element.
+* q: Numerical value representing the magnitude of the q-load.
+* Integer 1 or -1, representing the direction of the q-load.
+
+## Results
+Before the results can be requested, the system matrix must be solved.
+
+```python
+system.solve()
+```
+
+A plot of the element forces can be requested with the following methods:
+
+```python
+system.show_normal_force()
+system.show_shear_force()
+system.show_bending_moment()
+```
