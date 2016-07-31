@@ -12,7 +12,8 @@ The positive axes of the system are shown underneath. These axis should be taken
 
 ![](images/overview/axis.PNG)
 
-Two types of beams can be added to the structure.
+## Elements
+There can be added two types of beam to the structure.
 * A normal element:
     * This element has fixed nodes and can transfer:
         * normal force
@@ -28,3 +29,25 @@ system.add_element(location_list=[[0, 0], [3, -4]], EA=5000, EI=8000)
 # Add a truss element to the structure
 system.add_truss_element(location_list=[[0, 0], [0, -5]], EA=5000)
 ```
+
+### Parameters
+* location_list: A list containing tuples with the coordinates of node 1 and node 2 of the element.
+* EA: Integer or float value of the Young's modulus * Area
+
+## Node and Element ID's
+The ID's of the elements and the nodes are automatically generated. The first ID starts at 1. After adding all the elements to system, a visual result can be displayed.
+```python
+system.show_structure()
+```
+
+## Supports
+Supports are added to the nodes.
+Type of supports:
+* fixed:
+    * Fixates translation in x- and z-direction and fixates rotation in y-direction.
+* hinged:
+    * Fixates translation in x- and z-direction.
+* roll:
+    * Fixates translation in x- or z-direction.
+* spring
+    * Adds a spring in one directions. Translation and/ or rotation in the other directions is fixed.
