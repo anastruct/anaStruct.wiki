@@ -26,10 +26,10 @@ system.show_structure()
 system.q_load(elementID=2, q=10, direction=1)
 
 # add hinged support to node ID 1
-system.add_support_hinged(1)
+system.add_support_hinged(nodeID=1)
 
 # add fixed support to node ID 2
-system.add_support_fixed(3)
+system.add_support_fixed(nodeID=3)
 
 # solve
 system.solve()
@@ -52,4 +52,4 @@ system.show_shear_force()
 # show the normal force
 system.show_normal_force()
 ```
-![](https://github.com/ritchie46/structural_engineering/blob/wiki/wiki/normal_1.png?raw=true)
+![](images/example_1/normal_1.png)
