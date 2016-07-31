@@ -51,3 +51,17 @@ Type of supports:
     * Fixates translation in x- or z-direction.
 * spring
     * Adds a spring in one directions. Translation and/ or rotation in the other directions is fixed.
+
+```python
+system.add_support_fixed(nodeID=1)
+system.add_support_hinged(nodeID=1)
+system.add_support_roll(nodeID=1)
+system.add_support_spring(nodeID=4, translation=3, K=4000)
+```
+
+### Parameters
+* nodeID: Integer value representing the ID of the node
+* translation: Integer value representing the axis of the spring:
+    * 1: x-axis
+    * 2: z-axis
+    * 3: y-axis
