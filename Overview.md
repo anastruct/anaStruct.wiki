@@ -9,3 +9,5 @@ system = se.SystemElements()
 ```
 
 The positive axis of the system are shown underneath. These axis should be taken into account when inputting the coordinates of the structure. These axis also show the direction of the nummerical results.
+
+![](/images/overview/axis.png)
