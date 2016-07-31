@@ -76,12 +76,12 @@ system.q_load(elementID=2, q=10, direction=1)
 ```
 
 ### Parameters
-* Fx: Numerical value representing the force in the direction of the x-axis. For the opposite direction, use the minus sign.
-* Fz: Numerical value representing the force in the direction of the z-axis. 
-* nodeID: Integer value representing the ID of the node.
-* elementID: Integer value representing the ID of the element.
-* q: Numerical value representing the magnitude of the q-load.
-* Integer 1 or -1, representing the direction of the q-load.
+* __Fx:__ Numerical value representing the force in the direction of the x-axis. For the opposite direction, use the minus sign.
+* __Fz:__ Numerical value representing the force in the direction of the z-axis. 
+* __nodeID:__ Integer value representing the ID of the node.
+* __elementID:__ Integer value representing the ID of the element.
+* __q:__ Numerical value representing the magnitude of the q-load.
+* __direction:__ Integer 1 or -1, representing the direction of the q-load.
 
 ## Results
 Before the results can be requested, the system matrix must be solved.
