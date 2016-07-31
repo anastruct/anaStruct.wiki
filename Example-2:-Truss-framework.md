@@ -44,4 +44,4 @@ system.solve()
 # show the normal force
 system.show_normal_force()
 ```
-![](https://github.com/ritchie46/structural_engineering/blob/wiki/wiki/normal_2.png?raw=true)
+![](https://github.com/ritchie46/structural_engineering/blob/wiki/wiki/normal2.png?raw=true)
