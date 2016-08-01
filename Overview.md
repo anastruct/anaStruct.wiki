@@ -14,7 +14,7 @@ The positive axes of the system are shown underneath. These axis should be taken
 ![](images/overview/axis.PNG)
 
 ## Elements
-There can be added two types of beam to the structure.
+There can be added two types of beams to the structure.
 * A normal element:
     * This element has fixed nodes and can transfer:
         * normal force
@@ -56,7 +56,7 @@ Type of supports:
 ```python
 system.add_support_fixed(nodeID=1)
 system.add_support_hinged(nodeID=1)
-system.add_support_roll(nodeID=1)
+system.add_support_roll(nodeID=1, direction=1)
 system.add_support_spring(nodeID=4, translation=3, K=4000)
 ```
 
@@ -66,6 +66,9 @@ system.add_support_spring(nodeID=4, translation=3, K=4000)
     * 1: x-axis
     * 2: z-axis
     * 3: y-axis
+* __direction:__ Integer representing the direction that is fixed:
+    * 1: x-axis
+    * 2: z-axis
 
 ## Loads
 There can be added two types of loads. A point load at the nodes and a q-load at the elements. A point load can't be added in the middle of an element, just add another node!
