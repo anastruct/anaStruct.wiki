@@ -23,7 +23,7 @@ system.point_load(Fx=30, nodeID=2)
 system.q_load(q=10, elementID=2)
 
 system.show_structure()
-system.show_solve()
+system.solve()
 ```
 
 ![](https://github.com/ritchie46/structural_engineering/blob/wiki/wiki/example_3/structure_3.png?raw=true)
