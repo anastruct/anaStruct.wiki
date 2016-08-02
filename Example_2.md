@@ -23,9 +23,6 @@ system.show_structure()
 ![](https://github.com/ritchie46/structural_engineering/blob/wiki/wiki/structure_2.png?raw=true)
 
 ```python
-# get a visual of the element ID's and the node ID's
-system.show_structure()
-
 # add hinged supports at node ID 1 and node ID 2
 system.add_support_hinged(nodeID=1)
 system.add_support_hinged(nodeID=4)
