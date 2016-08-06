@@ -116,14 +116,16 @@ system.get_node_results(nodeID=2)
 
 ### Return value
 The method _get_node_results()_ returns a tuple if _nodeID_ represents a node's ID:
-* __returns:__ (
-nodeID,
-Fx,
-Fz,
-Ty,
-ux,
-uz,
-phi_y
-)
+* __returns:__ (  
+nodeID,  
+Fx,  
+Fz,  
+Ty,  
+ux,  
+uz,  
+phi_y  
+)  
+
+
 
 
