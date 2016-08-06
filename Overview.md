@@ -96,6 +96,7 @@ system.solve()
 A plot of the element forces can be requested with the following methods:
 
 ```python
+system.show_reaction_force()
 system.show_normal_force()
 system.show_shear_force()
 system.show_bending_moment()
