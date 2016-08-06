@@ -38,18 +38,29 @@ system.solve()
 system.show_structure()
 ```
 ![](https://github.com/ritchie46/structural_engineering/blob/wiki/wiki/supports_1_.png?raw=true)
+
 ```python
-# show the bending moment
-system.show_bending_moment()
+# show the reaction forces
+system.show_reaction_force()
 ```
-![](https://github.com/ritchie46/structural_engineering/blob/wiki/wiki/moment_1.png?raw=true)
-```python
-# show the shear force
-system.show_shear_force()
-```
-![](https://github.com/ritchie46/structural_engineering/blob/wiki/wiki/shear_1.png?raw=true)
+![](images/example_1/reaction_1.png)
+
 ```python
 # show the normal force
 system.show_normal_force()
 ```
 ![](images/example_1/normal_1.png)
+
+```python
+# show the bending moment
+system.show_bending_moment()
+```
+![](https://github.com/ritchie46/structural_engineering/blob/wiki/wiki/moment_1.png?raw=true)
+
+
+```python
+# show the shear force
+system.show_shear_force()
+```
+![](https://github.com/ritchie46/structural_engineering/blob/wiki/wiki/shear_1.png?raw=true)
+

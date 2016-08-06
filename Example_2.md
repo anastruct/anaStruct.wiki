@@ -34,10 +34,19 @@ system.point_load(Fx=10, nodeID=2)
 system.show_structure()
 ```
 ![](https://github.com/ritchie46/structural_engineering/blob/wiki/wiki/structure_wi_supp_2.png?raw=true)
+
 ```python
 # solve
 system.solve()
 
+
+# show the reaction forces
+system.show_reaction_force()
+```
+![](images/example_2/reaction_2.png)
+
+
+```python
 # show the normal force
 system.show_normal_force()
 ```
