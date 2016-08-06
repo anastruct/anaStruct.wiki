@@ -125,6 +125,15 @@ ux,
 uz,  
 phi_y  
 )  
+  
+* __Fx:__ Float value of the force in the direction of the x-axis.  
+* __Fz:__ Float value of the force in the direction of the z-axis.  
+* __Ty:__ Float value of the moment in the direction of the y-axis.  
+* __ux:__ Float value of the displacement in the direction of the x-axis.  
+* __uz:__ Float value of the displacement in the direction of the z-axis.  
+* __phi_y:__ Float value of the rotation in the direction of the y-axis.  
+
+If the given value of _nodeID == 0_ the method returns a list containing tuples as described above, representing all nodes.
 
 
 
