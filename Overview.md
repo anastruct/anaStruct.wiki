@@ -8,12 +8,12 @@ import StructuralEngineering.FEM.system as se
 system = se.SystemElements()
 ```
 
-## 1. Coordinate system
+# 1. Coordinate system
 The positive axes of the system are shown underneath. These axis should be taken into account when inputting the coordinates of the structure. These axis also show the direction of the nummerical results.
 
 ![](images/overview/axis.PNG)
 
-## 2. Elements
+# 2. Elements
 There can be added two types of beams to the structure.
 * A normal element:
     * This element has fixed nodes and can transfer:
@@ -35,13 +35,13 @@ system.add_truss_element(location_list=[[0, 0], [0, -5]], EA=5000)
 * __location_list:__ A list containing tuples with the coordinates of node 1 and node 2 of the element.
 * __EA:__ Integer or float value of the Young's modulus * Area
 
-## 3. Node and Element ID's
+# 3. Node and Element ID's
 The ID's of the elements and the nodes are automatically generated. The first ID starts at 1. After adding all the elements to system, a visual result can be displayed.
 ```python
 system.show_structure()
 ```
 
-## Supports
+# 4. Supports
 Supports are added to the nodes.
 Type of supports:
 * fixed:
@@ -70,8 +70,8 @@ system.add_support_spring(nodeID=4, translation=3, K=4000)
     * 1: x-axis
     * 2: z-axis
 
-## 4. Loads
-There can be added two types of loads. A point load at the nodes and a q-load at the elements. A point load can't be added in the middle of an element, just add another node!
+# 5. Loads
+Two types of loads can be added. A point load at the nodes and a q-load at the elements. A point load can't be added in the middle of an element, just add another node!
 
 ```python
 system.point_load(Fx=10, nodeID=2)
@@ -86,7 +86,8 @@ system.q_load(elementID=2, q=10, direction=1)
 * __q:__ Numerical value representing the magnitude of the q-load.
 * __direction:__ Integer 1 or -1, representing the direction of the q-load.
 
-## 5. Results
+
+# 6. Results
 Before the results can be requested, the system matrix must be solved.
 
 ```python
@@ -101,3 +102,28 @@ system.show_normal_force()
 system.show_shear_force()
 system.show_bending_moment()
 ```
+
+
+## Numerical results
+Numerical results can be requested for nodes.
+
+```python
+system.get_node_results(nodeID=2)
+```
+
+### Parameters
+* __nodeID:__ Integer value representing the ID of the node.
+
+### Return value
+The method _get_node_results()_ returns a tuple if _nodeID_ represents a node's ID:
+* __returns:__ (
+nodeID,
+Fx,
+Fz,
+Ty,
+ux,
+uz,
+phi_y
+)
+
+
