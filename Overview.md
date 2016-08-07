@@ -126,7 +126,7 @@ uz,
 phi_y  
 )  
   
-* __Fx:__ Float value of the force in the direction of the x-axis. 
+* __Fx:__ Float value of the force in the direction of the x-axis.
 * __Fz:__ Float value of the force in the direction of the z-axis.  
 * __Ty:__ Float value of the moment in the direction of the y-axis.  
 * __ux:__ Float value of the displacement in the direction of the x-axis.  
