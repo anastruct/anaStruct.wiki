@@ -9,6 +9,7 @@ $ python setup.py install
 
 ## 2D FEM Frames and Trusses
 ![](images/random/displacement_2.png)
+![](images/example_3/reaction_3.png)
 
 Overview on how to use the package:  
 * [Overview](https://github.com/ritchie46/structural_engineering/wiki/Overview)  
