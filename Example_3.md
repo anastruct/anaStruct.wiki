@@ -56,4 +56,4 @@ system.show_bending_moment()
 ```python
 system.show_displacement()
 ```
-![](wiki/images/example_3/displacement_3.png)
+![](images/example_3/displacement_3.png)

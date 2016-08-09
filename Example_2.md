@@ -55,4 +55,4 @@ system.show_normal_force()
 ```python
 system.show_displacement()
 ```
-![](wiki/images/example_2/displacement_2.png)
+![](images/example_2/displacement_2.png)

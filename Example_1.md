@@ -69,4 +69,4 @@ system.show_bending_moment()
 # show the displacements
 system.show_displacement()
 ```
-![](wiki/images/example_1/displacement_1.png)
+![](images/example_1/displacement_1.png)
