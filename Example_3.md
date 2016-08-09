@@ -52,3 +52,8 @@ system.show_shear_force()
 system.show_bending_moment()
 ```
 ![](https://github.com/ritchie46/structural_engineering/blob/wiki/wiki/example_3/moment_3.png?raw=true)
+
+```python
+system.show_displacement()
+```
+![](wiki/images/example_3/displacement_3.png)

@@ -51,3 +51,8 @@ system.show_reaction_force()
 system.show_normal_force()
 ```
 ![](https://github.com/ritchie46/structural_engineering/blob/wiki/wiki/normal2.png?raw=true)
+
+```python
+system.show_displacement()
+```
+![](wiki/images/example_2/displacement_2.png)

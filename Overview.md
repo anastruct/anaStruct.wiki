@@ -103,6 +103,10 @@ system.show_shear_force()
 system.show_bending_moment()
 ```
 
+A plot of the displacements due to bending and extension is requested by:
+```python
+system.show_displacement()
+```
 
 ## Numerical results
 Numerical results can be requested for nodes.
