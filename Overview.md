@@ -71,11 +71,13 @@ system.add_support_spring(nodeID=4, translation=3, K=4000)
     * 2: z-axis
 
 # 5. Loads
-Two types of loads can be added. A point load at the nodes and a q-load at the elements. A point load can't be added in the middle of an element, just add another node!
+Three types of loads can be added. Point loads at the nodes, q-loads at the elements and torque/moment loads at the nodes. 
+A point load and a torque load can't be added in the middle of an element, just add another node!
 
 ```python
 system.point_load(Fx=10, nodeID=2)
-system.q_load(elementID=2, q=10, direction=1)
+system.moment_load(Ty=10, nodeID=3)
+system.q_load(q=10, elementID=2)
 ```
 
 ### Parameters
@@ -84,7 +86,7 @@ system.q_load(elementID=2, q=10, direction=1)
 * __nodeID:__ Integer value representing the ID of the node.
 * __elementID:__ Integer value representing the ID of the element.
 * __q:__ Numerical value representing the magnitude of the q-load.
-* __direction:__ Integer 1 or -1, representing the direction of the q-load.
+
 
 
 # 6. Results
