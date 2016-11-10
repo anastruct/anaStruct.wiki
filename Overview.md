@@ -34,6 +34,8 @@ system.add_truss_element(location_list=[[0, 0], [0, -5]], EA=5000)
 ### Parameters
 * __location_list:__ A list containing tuples with the coordinates of node 1 and node 2 of the element.
 * __EA:__ Integer or float value of the Young's modulus * Area
+* __EI:__ Integer or float value of the Young's modulus * Moment of Inertia
+* __hinge:__ Integer. Default value is None. Optional values hinge=1 or hinge=2. This will result in an hinged node at the given node id.
 
 # 3. Node and Element ID's
 The ID's of the elements and the nodes are automatically generated. The first ID starts at 1. After adding all the elements to system, a visual result can be displayed.
